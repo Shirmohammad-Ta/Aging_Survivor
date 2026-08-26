@@ -1,0 +1,5 @@
+Comparison,Wilcoxon_stat,p_value
+MOSurvivor vs Default_XGBoost_AllCpGs,156.0,0.11907656863331795
+MOSurvivor vs GA_WeightThreshold_HPO,200.0,0.5158484429121017
+MOSurvivor vs PSO_WeightThreshold_HPO,185.0,0.338741784915328
+MOSurvivor vs RandomSearch_WeightThreshold_HPO,184.0,0.3284698575735092
